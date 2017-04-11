@@ -2,7 +2,7 @@ Required Elements
 1.	A minimum of five (5) separate pages
 2.	CSS-based web site (tables must NOT be used for layout)
 3.	Web Content Accessibility Guidelines 1.0 Compliant (ADA Section 508 Compliant at minimum) 
-a.	Site passes automated verification from Cynthia Says portal (http://www.CynthiaSays.com/)
+a.	1. Site passes automated verification from Cynthia Says portal (http://www.CynthiaSays.com/)
 b.	All pages contain "Skip to:" links and link to the Accessibility Statement page as the first element in the page
 4.	Interactive navigation system 
 a.	Must include all top-level categories
